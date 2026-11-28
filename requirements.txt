@@ -1,0 +1,5 @@
+# Python 3.10+
+numpy>=1.24        # required by the kit and the agents (only dependency needed for grading)
+matplotlib>=3.7    # learning-curve and comparison plots for the report
+pandas>=2.0        # tabulating experiment results
+pytest>=7.0        # running tests/test_agents.py
